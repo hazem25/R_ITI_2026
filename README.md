@@ -1,4 +1,4 @@
-# ITI_WebCmsTrack
+# ISI_2026
 
 ## HTML and CSS Project
 
@@ -7,3 +7,7 @@
 ## VCS Course
 
     GitHub Course
+
+### Author
+
+    Hazem    
